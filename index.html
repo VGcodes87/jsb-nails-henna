@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JSB Nails & Henna</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #fff;
+    color: #333;
+}
+
+/* NAVBAR */
+nav {
+    background: #b76e79;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(183,110,121,0.6), rgba(183,110,121,0.6)),
+    url('https://images.unsplash.com/photo-1604654894610-df63bc536371');
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+}
+
+.hero p {
+    margin: 10px 0;
+}
+
+.btn {
+    background: white;
+    color: #b76e79;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 40px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #b76e79;
+}
+
+/* SERVICES */
+.services {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: #f8e9ec;
+    padding: 20px;
+    border-radius: 15px;
+    width: 250px;
+    text-align: center;
+}
+
+/* PRICING */
+.pricing {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.price-box {
+    background: #fff;
+    border: 1px solid #eee;
+    padding: 20px;
+    width: 280px;
+    border-radius: 15px;
+}
+
+.price-box h3 {
+    color: #b76e79;
+    margin-bottom: 10px;
+}
+
+/* ABOUT */
+.about {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+}
+
+/* CONTACT */
+.contact {
+    text-align: center;
+}
+
+.contact a {
+    display: block;
+    margin: 10px;
+    color: #b76e79;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    background: #b76e79;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* MOBILE */
+@media(max-width: 768px){
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+    <h2>JSB Nails & Henna</h2>
+    <div>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div>
+        <h1>Luxury Nails & Henna</h1>
+        <p>Where beauty meets precision & elegance</p>
+        <a href="https://wa.me/27814857385" class="btn">Book on WhatsApp</a>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+    <h2 class="section-title">Our Services</h2>
+    <div class="services">
+        <div class="card">Gel Hands & Feet</div>
+        <div class="card">Gel X Extensions</div>
+        <div class="card">Nail Art & Designs</div>
+        <div class="card">Henna Designs</div>
+    </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+    <h2 class="section-title">Pricing</h2>
+    <div class="pricing">
+
+        <div class="price-box">
+            <h3>Nails</h3>
+            <p>Gel Hands – R110</p>
+            <p>Gel Toes – R120</p>
+            <p>Gel X Tips – R60</p>
+            <p>Hands & Toes – R185</p>
+            <p>Nail Art – R5 per nail</p>
+            <p>Chrome – R3 per nail</p>
+            <p>Cat Eye – R5 per nail</p>
+            <p>Soak Off – R40</p>
+        </div>
+
+        <div class="price-box">
+            <h3>Henna</h3>
+            <p>Hands – R60</p>
+            <p>Extended Hands – R80</p>
+            <p>Feet – R70</p>
+            <p>Extended Feet – R90</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2 class="section-title">About Us</h2>
+    <div class="about">
+        <p>
+        JSB Nails & Henna is a proudly small, owner-run business established in 2023. 
+        We specialise in Gel-X, gel on natural nails, and custom nail art including chrome, stones, glitter, and cat-eye effects.
+        </p>
+
+        <br>
+
+        <p>
+        We also offer beautiful Henna designs—from simple elegance to intricate masterpieces.
+        Every client is treated with care, comfort, and attention to detail.
+        </p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <div class="contact">
+        <a href="https://wa.me/27814857385">📞 WhatsApp: 081 485 7385</a>
+        <a href="https://instagram.com/jsb_nails_and_henna">📷 Instagram: @jsb_nails_and_henna</a>
+        <p>📍 Clayfield, Phoenix</p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 JSB Nails & Henna | Designed with elegance</p>
+</footer>
+
+</body>
+</html>
